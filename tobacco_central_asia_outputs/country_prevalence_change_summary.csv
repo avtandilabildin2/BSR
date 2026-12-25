@@ -1,0 +1,6 @@
+country_code,country,latest_year,latest_total_pct,baseline_2000_pct,change_pp_2000_to_latest,relative_change_pct,total_observations
+KAZ,Kazakhstan,2024.0,21.1,35.1,-14.0,-39.88603988603988,9
+KGZ,Kyrgyz Republic,2024.0,22.2,33.4,-11.2,-33.532934131736525,9
+UZB,Uzbekistan,2024.0,16.3,28.9,-12.599999999999998,-43.598615916955005,9
+TKM,Turkmenistan,2024.0,5.4,14.4,-9.0,-62.5,9
+TJK,Tajikistan,,,,,,0

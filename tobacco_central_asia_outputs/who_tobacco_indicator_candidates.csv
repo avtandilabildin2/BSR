@@ -1,0 +1,379 @@
+IndicatorCode,IndicatorName,Language
+Camp_gov_prog,Campaign was part of a comprehensive tobacco control programme,EN
+E11_brand_stretching,Ban on non-tobacco goods AND services identified with tobacco brand names,EN
+E11_compliance,Compliance of ban on non-tobacco goods AND services identified with tobacco brand names,EN
+E12_brand_sharing,Ban on brand name of non-tobacco products used for tobacco product,EN
+E12_compliance,Compliance of ban on brand name of non-tobacco products used for tobacco product,EN
+E13_compliance,Compliance of ban on appearance of tobacco brands in TV and/or films (product placement),EN
+E14_compliance,Compliance of ban on appearance of tobacco products in TV and/or films,EN
+E14b_movies_anti_tob_ads,"Requirement to present prescribed anti-tobacco ads before, during or after the broadcasting or showing of any visual entertainment media product that depicts tobacco products, use or images",EN
+E21_vending_machines,Complete ban on tobacco vending machines,EN
+E24_internet_sales_ban,Ban on internet sales of tobacco products,EN
+E18_csr_anti_tobacco_media,"Ban on tobacco companies funding or making contributions (including in-kind contributions) to smoking prevention media campaigns, including those directed at youth",EN
+E20_subnational_exists,"Subnational laws or regulations exist banning some or all types of tobacco advertising, promotion and sponsorship",EN
+E14a_prod_tv_films,Ban on appearance of tobacco products in TV and/or films,EN
+E15c_sponsor_publicity,"Banning the publicity of financial or other sponsorship or support by the tobacco industry of events, activities, individuals",EN
+E17_csr_promo_others,Ban on entities other than tobacco companies/tobacco industry publicizing the Corporate Social Responsibility activities of the tobacco companies,EN
+E22_subnational_exists,"Subnational bans on tobacco advertising, promotion and sponsorship",EN
+E25_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,EN
+E6b_ban_display_pt_of_sale,Ban on display of tobacco products at points of sale,EN
+E9_compliance,Compliance of ban on free distribution of tobacco products in the mail or through other means,EN
+E9_free_distrib,Ban on free distribution of tobacco products in the mail or through other means,EN
+E_Group,"Enforcing bans on tobacco advertising, promotion and sponsorship",EN
+E13_brand_placement,Ban on appearance of tobacco brands in TV and/or films (product placement),EN
+E14_prod_tv_films,Appearance of tobacco products in TV and/or films,EN
+E16_csr_promo_self,Ban on tobacco companies/tobacco industry publicizing their “Corporate Social Responsibility” activities,EN
+E19_movies_anti_tob_ads,"Required anti-tobacco ads for any visual entertainment media product that depicts tobacco products, use or images",EN
+O_Avail_hlth_clin,Treatment for tobacco dependence available in health clinics or other primary care facilities,EN
+O_Avail_other,Treatment for tobacco dependence available in other settings,EN
+O_Ins_community,Treatment for tobacco dependence in the community cost covered,EN
+O_Ins_hlth_clin,Treatment for tobacco dependence in health clinics or other primary care facilities cost covered,EN
+O_Avail_community,Treatment for tobacco dependence available in the community,EN
+O_Avail_hosp,Treatment for tobacco dependence available in hospitals,EN
+O_Avail_off_hlth_prof,Treatment for tobacco dependence available in offices of health professionals,EN
+O_Ins_hosp,Treatment for tobacco dependence in hospitals cost covered,EN
+O_Ins_off_hlth_prof,Treatment for tobacco dependence in offices of health professionals cost covered,EN
+O_NRT_where,Nicotine replacement therapy - place available,EN
+O_Ins_other,Treatment for tobacco dependence in other settings cost covered,EN
+O_NRT_EML,Nicotine replacement therapy on the Essential Medicines List,EN
+O_NRT_sold,Nicotine replacement therapy - legally sold,EN
+O_Avail_hlthSPACEclin,Treatment for tobacco dependence available in health clinics or other primary care facilities,EN
+P_count_places_sf,National smoking ban: NUMBER OF PLACES SMOKE-FREE,EN
+O_Group,Offering help to quit tobacco use,EN
+O_NRT_ins,Nicotine replacement therapy - cost covered,EN
+P_Group,Protecting people from tobacco smoke,EN
+P1_compliance,Compliance of ban on smoking in HEALTH-CARE FACILITIES,EN
+P12_fines_establishment,National smoking ban: FINES ON THE ESTABLISHMENT,EN
+P14_funds_for_enforce,National smoking ban: DEDICATED FUNDS FOR ENFORCEMENT,EN
+P3_compliance,Compliance of ban on smoking in UNIVERSITIES,EN
+P3_universities,National smoking ban in UNIVERSITIES,EN
+P6_compliance,Compliance of ban on smoking in RESTAURANTS,EN
+P6_restaurants,National smoking ban in RESTAURANTS,EN
+P7_compliance,Compliance of ban on smoking in PUBS AND BARS,EN
+P8_pub_transp,National smoking ban in PUBLIC TRANSPORT,EN
+R_afford_gdp,Affordability - percentage of GDP per capita required to purchase 2000 cigarettes of the most sold brand,EN
+M_Est_cig_curr,Estimate of current cigarette smoking prevalence (%),EN
+R_Curr_lowest_cost,Cheapest brand of cigarettes - currency reported,EN
+M_Est_tob_curr,Estimate of current tobacco use prevalence (%),EN
+M_Est_cig_daily_crude,"Daily cigarette smoking, crude adjusted",EN
+M_smkless_svy_national_adult,Representativeness of survey of adults - smokeless,EN
+M_smkless_svy_yr_youth,Year of survey of youth - smokeless,EN
+P1_healthcare,National smoking ban in HEALTH-CARE FACILITIES,EN
+P11_fines_any,National smoking ban: FINES FOR VIOLATIONS,EN
+P4_govt,National smoking ban in GOVERNMENT FACILITIES,EN
+P5_compliance,Compliance of ban on smoking in INDOOR OFFICES,EN
+P9_all_other,National smoking ban in ALL OTHER INDOOR PUBLIC PLACES,EN
+PC_sfe_compliance,Compliance with regulations on smoke-free environments (national legislation),EN
+P5_indoor_off,National smoking ban in INDOOR OFFICES,EN
+P7_pubs,National smoking ban in PUBS AND BARS,EN
+R_afford_price_dispersion,Tobacco tax structure: Price dispersion: Share of cheapest brand price in premium brand price (%) (the higher the % the smaller the gap),EN
+R_afford_tax_auto_adjust,Tobacco tax structure: Specific tax component automatically adjusted for inflation (or other),EN
+M_Est_tob_daily,Estimate of daily tobacco use prevalence (%),EN
+M_Est_tob_daily_crude,"Daily tobacco smoking, crude adjusted",EN
+M_Group,Monitoring tobacco use and prevention policies,EN
+M_smkless_age_range_adult,Adult survey age range - smokeless,EN
+M_smkless_def_text_adult,Adult smokeless tobacco use indicator definition,EN
+M_smkless_def_text_youth,Youth smokeless tobacco use indicator definition,EN
+M_smkless_survey_title_youth,Name of survey of youth - smokeless,EN
+M_smkless_svy_yr_adult,Year of survey of adults - smokeless,EN
+R_Ad_val_estimate,Most sold brand of cigarettes - taxes as a % of price - ad valorem excise,EN
+P10_subnat_auth_exists,Subnational smoking bans - authority exists,EN
+P13_fines_smoker,National smoking ban: FINES ON THE PATRON,EN
+P15_complaints,National smoking ban: CITIZEN COMPLAINTS AND INVESTIGATIONS,EN
+R_admin_tax_stamps,Tax administration: Tax stamps applied on tobacco products,EN
+R_excise_incr,Tobacco excises increased over the survey period,EN
+R_Other_average,Average - taxes as a % of cigarette price - other taxes,EN
+M_smkless_prev_adult,Adult smokeless tobacco use indicator rate,EN
+M_smkless_prev_youth,Youth smokeless tobacco use indicator rate,EN
+M_smkless_survey_title_adult,Name of survey of adults - smokeless,EN
+R_Group,Raising taxes on tobacco,EN
+R_imp_duty_average,Average - taxes as a % of cigarette price - import duties,EN
+R_imp_duty_estimate,Most sold brand of cigarettes - taxes as a % of price - import duties,EN
+R_Other_estimate,Most sold brand of cigarettes - taxes as a % of price - other taxes,EN
+R_Price_premium_ppp,Premium brand of cigarettes - price in international dollars,EN
+R_Price_mp_estimate,Most sold brand of cigarettes - price in currency reported,EN
+R_Price_premium_usd,Premium brand of cigarettes - price in US$ at official exchange rates,EN
+R_Sp_excise_estimate,Most sold brand of cigarettes - taxes as a % of price - specific excise,EN
+R_VAT_estimate,Most sold brand of cigarettes - taxes as a % of price - value added tax,EN
+P2_compliance,Compliance of ban on smoking in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,EN
+P2_education,National smoking ban in EDUCATIONAL FACILITIES EXCEPT UNIVERSITIES,EN
+P4_compliance,Compliance of ban on smoking in GOVERNMENT FACILITIES,EN
+P8_compliance,Compliance of ban on smoking in PUBLIC TRANSPORT,EN
+R_Ad_val_average,Average - taxes as a % of cigarette price - ad valorem excise,EN
+R_admin_duty_free_allowance,"Tax administration: If duty free imports are limited, duty free allowance (number of cigarette sticks)",EN
+R_Curr_mp,Most sold brand of cigarettes - currency reported,EN
+R_Curr_premium_cost,Premium brand of cigarettes - currency reported,EN
+R_Price_premium_estimate,Premium brand of cigarettes - price in currency reported,EN
+M_Est_cig_curr_crude,"Current cigarette smoking, crude adjusted",EN
+M_Est_cig_daily,Estimate of daily cigarette smoking prevalence (%),EN
+M_smkless_age_range_youth,Youth survey age range - smokeless,EN
+M_smkless_svy_national_youth,Representativeness of survey of youth - smokeless,EN
+R_Sp_excise_average,Average - taxes as a % of cigarette price - specific excise,EN
+R_total_tax_average,Average - taxes as a % of cigarette price - total tax,EN
+R_total_tax_estimate,Most sold brand of cigarettes - taxes as a % of price - total tax,EN
+R_VAT_average,Average - taxes as a % of cigarette price - value added tax,EN
+Rev_imp_other,Annual tax revenues - import duties and all other taxes (excluding corporate taxes on tobacco companies),EN
+Rev_type,Annual tax revenues - tobacco products included,EN
+SDGTOBACCO,Age-standardized prevalence of current tobacco smoking among persons aged 15 years and older,EN
+SHS_2,Percentage of women (15+ years) exposed to second-hand smoke,EN
+SHS_3,Percentage of men (15+ years) exposed to second-hand smoke,EN
+SHS_4,Second-hand smoke attributable deaths,EN
+SHS_6,Second-hand smoke attributable deaths per 100'000 capita,EN
+SHS_1,Percentage of children under 15 years exposed to second-hand smoke,EN
+SHS_8,Second-hand smoke attributable deaths ('000) in children under 5 years,EN
+SHS_9,Second-hand smoke  attributable deaths per 100'000 children under 5 years,EN
+TOBACCO_0000000192,Prevalence of smoking any tobacco product among persons aged >= 15 years,EN
+TOBACCO_0000000209,Fines for violations,EN
+TOBACCO_0000000212,Dedicated funds for enforcement,EN
+TOBACCO_0000000213,Citizen complaints and investigations,EN
+TOBACCO_0000000361,Access to a toll-free quit line,EN
+TOBACCO_0000000364,Smoking cessation support is available in offices of health professionals,EN
+TOBACCO_0000000366,Smoking cessation support is available in other settings,EN
+TOBACCO_0000000367,Nicotine replacement therapy - legally sold,EN
+TOBACCO_0000000368,Nicotine replacement therapy - place available,EN
+TOBACCO_0000000344,Prevalence of current tobacco use among adolescents aged 13-15 years,EN
+TOBACCO_0000000346,Exposure to smoke at home,EN
+TOBACCO_0000000347,Exposure to smoke outside home,EN
+TOBACCO_0000000362,Smoking cessation support is available in hospitals,EN
+TOBACCO_0000000365,Smoking cessation support is available in the community,EN
+TOBACCO_0000000371,Varenicline - legally sold,EN
+TOBACCO_0000000389,Number of health warnings approved by the law for other smoked tobacco packaging,EN
+TOBACCO_0000000390,Health warnings on other smoked tobacco packaging must be rotated,EN
+TOBACCO_0000000211,Fines on the patron,EN
+SHS_10,Second-hand smoke attributable DALYs ('000) in children under 5 years,EN
+SHS_11,Second-hand smoke  attributable DALYs per 100'000 children under 5 years,EN
+SHS_5,Second-hand smoke attributable DALYs ('000),EN
+SHS_7,Second-hand smoke attributable DALYs per 100'000 capita,EN
+TOBACCO_0000000393,Health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health,EN
+TOBACCO_0000000505,Year of survey of youth,EN
+TOBACCO_0000000370,Bupropion - place available,EN
+TOBACCO_0000000386,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,EN
+TOBACCO_0000000387,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,EN
+TOBACCO_0000000388,Specific health warnings are mandated for other smoked tobacco packaging,EN
+TOBACCO_0000000394,"Font style, font size and colour of health warnings are mandated for other smoked tobacco packaging",EN
+TOBACCO_0000000507,Repeating interval for survey of youth (years),EN
+W_Group,Warning about the dangers of tobacco,EN
+W10_graphic_B,Do the health warnings on other smoked tobacco packaging include a photograph or graphic?,EN
+W10_graphic_C,Do the health warnings on smokeless tobacco packaging include a photograph or graphic?,EN
+W11_outside_pack_C,Do health warnings appear on each smokeless tobacco package and any outside packaging and labelling used in the retail sale?,EN
+W12_imports_dutyfree_B,Health warnings on other smoked tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,EN
+TOBACCO_0000000392,Health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale,EN
+TOBACCO_0000000395,Health warnings on other smoked tobacco packaging must be written in the principal language(s) of the country,EN
+UHC_TOBACCONO,Prevalence of non-use of tobacco,EN
+W1_HW_law_B,Law mandates that health warnings appear on other smoked tobacco packages,EN
+W1_HW_law_C,Law mandates that health warnings appear on smokeless tobacco packages,EN
+W12_imports_dutyfree_C,Health warnings on smokeless tobacco packaging law applys to products whether manufactured domestically imported AND for duty-free sale,EN
+W11_outside_pack_A,Do health warnings appear on each cigarette package and any outside packaging and labelling used in the retail sale?,EN
+W14_harm_effects_A,Do health warnings on cigarette packaging describe the harmful effects of tobacco use on health?,EN
+TOBACCO_0000000210,Fines on the establishment,EN
+TOBACCO_0000000342,Daily users of any smokeless tobacco product (crude rate),EN
+TOBACCO_0000000345,Current smokers of cigarettes (youth rate),EN
+TOBACCO_0000000363,Smoking cessation support is available in health clinics or other primary care facilities,EN
+TOBACCO_0000000369,Bupropion - legally sold,EN
+TOBACCO_0000000372,Varenicline - place available,EN
+TOBACCO_0000000391,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,EN
+TOBACCO_0000000396,Health warnings on other smoked tobacco packaging must include a photograph or graphic,EN
+TOBACCO_0000000506,Representativeness of youth survey,EN
+W15_specific_hw_A,Does the law mandate specific health warnings on cigarette packaging?,EN
+W15_specific_hw_B,Does the law mandate specific health warnings on other smoked tobacco packaging?,EN
+W17_fines_A,Health warnings on cigarette packaging law requires or establishes fines for violations,EN
+W17_fines_B,Health warnings on other smoked tobacco packaging law requires or establishes fines for violations,EN
+W2_pc_front_back_B,Percentage of principal display area mandated to be covered by health warnings - front and back of other smoked tobacco packaging,EN
+W20_flavours_C,Smokeless tobacco packaging and labelling must not use descriptors depicting flavours,EN
+W21_emissions_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,EN
+W22_emissions_qual_B,Other smoked tobacco packaging and labelling must display qualitative information on relevant constituents and emissions,EN
+W22_emissions_qual_C,Smokeless tobacco packaging and labelling must display qualitative information on relevant constituents and emissions,EN
+W16_number_hw_A,How many health warnings are approved by the law for cigarette packaging?,EN
+W13_ind_liability_C,Health warnings on smokeless tobacco packaging do not remove or diminish the liability of the tobacco industry,EN
+W14_harm_effects_B,Do health warnings on other smoked tobacco packaging describe the harmful effects of tobacco use on health?,EN
+W16_number_hw_B,How many health warnings are approved by the law for other smoked tobacco packaging?,EN
+W16_number_hw_C,How many health warnings are approved by the law for smokeless tobacco packaging?,EN
+W19_colours_numbers_A,Cigarette packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,EN
+W2_pc_front_back_A,Percentage of principal display area mandated to be covered by health warnings - front and back of cigarette packaging,EN
+W20_flavours_B,Other smoked tobacco packaging and labelling must not use descriptors depicting flavours,EN
+W21_emissions_quant_C,Smokeless tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,EN
+W23_emissions_front_back_C,Smokeless tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,EN
+W18_misleading_terms_C,Ban on deceitful terms on smokeless tobacco packaging,EN
+W19_colours_numbers_B,Other smoked tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,EN
+W19_colours_numbers_C,Smokeless tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,EN
+W2_pc_front_back_C,Percentage of principal display area mandated to be covered by health warnings - front and back of smokeless tobacco packaging,EN
+W21_emissions_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,EN
+W22_emissions_qual_A,Cigarette packaging and labelling must display qualitative information on relevant constituents and emissions,EN
+W23_emissions_front_back_A,Cigarette packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,EN
+W23_emissions_front_back_B,Other smoked tobacco packaging and labelling must display qualitative information on constituents and emissions on one or more of the principal display areas,EN
+W24_exp_date_B,Other smoked tobacco packaging and labelling must not display expiry dates,EN
+W1_HW_law_A,Law mandates that health warnings appear on tobacco packages,EN
+W10_graphic_A,Do the health warnings on cigarette packaging include a photograph or graphic?,EN
+W11_outside_pack_B,Do health warnings appear on each other smoked tobacco package and any outside packaging and labelling used in the retail sale?,EN
+W12_imports_dutyfree_A,Health warnings on cigarette packaging law applys to products whether manufactured domestically imported AND for duty-free sale,EN
+W13_ind_liability_A,Health warnings on cigarette packaging do not remove or diminish the liability of the tobacco industry,EN
+W13_ind_liability_B,Health warnings on other smoked tobacco packaging do not remove or diminish the liability of the tobacco industry,EN
+W14_harm_effects_C,Do health warnings on smokeless tobacco packaging describe the harmful effects of tobacco use on health?,EN
+W15_specific_hw_C,Does the law mandate specific health warnings on smokeless tobacco packaging?,EN
+W17_fines_C,Health warnings on smokeless tobacco packaging law requires or establishes fines for violations,EN
+W24_exp_date_A,Cigarette packaging and labelling must not display expiry dates,EN
+W25_quitline_number_C,The quit line number must appear on smokeless tobacco packaging or labelling,EN
+W26_plainSPACEpackaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,EN
+W3_pc_front_C,Percentage of principal display area mandated to be covered by health warnings - front of smokeless tobacco packaging,EN
+W4_pc_back_B,Percentage of principal display area mandated to be covered by health warnings - back of other smoked tobacco packaging,EN
+W8_princ_langs_B,Are the health warnings on other smoked tobacco packaging written in the principal language(s) of the country?,EN
+W9_no_obscure_C,Health warnings on smokeless tobacco packaging must not be obscured in any way including by required markings such as tax stamps,EN
+W26_plain_packaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,EN
+W4_pc_back_C,Percentage of principal display area mandated to be covered by health warnings - back of smokeless tobacco packaging,EN
+W5_top_side_B,Health warnings on other smoked tobacco packaging must be placed at the top of the principal display areas of the package,EN
+W5_top_side_C,Health warnings on smokeless tobacco packaging must be placed at the top of the principal display areas of the package,EN
+W6_font_A,"Does the law mandate font style, font size and colour of health warnings on cigarette packaging?",EN
+W7_rotation_A,Are the health warnings on cigarette packaging rotating?,EN
+W9_no_obscure_B,Health warnings on other smoked tobacco packaging must not be obscured in any way including by required markings such as tax stamps,EN
+W18_misleading_terms_A,Ban on deceitful terms on cigarette packaging,EN
+W18_misleading_terms_B,Ban on deceitful terms on other smoked tobacco packaging,EN
+W20_flavours_A,Cigarette packaging and labelling must not use descriptors depicting flavours,EN
+W21_emissions_quant_B,Other smoked tobacco packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,EN
+W-MM_Group,Anti-tobacco mass media campaigns,EN
+W24_exp_date_C,Smokeless tobacco packaging and labelling must not display expiry dates,EN
+W25_quitline_number_A,The quit line number must appear on cigarette packaging or labelling,EN
+W25_quitline_number_B,The quit line number must appear on other smoked tobacco packaging or labelling,EN
+W26_plain_packaging_B,Plain packaging of other smoked tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,EN
+W3_pc_front_A,Percentage of principal display area mandated to be covered by health warnings - front of cigarette packaging,EN
+W6_font_B,"Does the law mandate font style, font size and colour of health warnings on other smoked tobacco packaging?",EN
+W8_princ_langs_C,Are the health warnings on smokeless tobacco packaging written in the principal language(s) of the country?,EN
+W9_no_obscure_A,Health warnings on cigarette packaging must not be obscured in any way including by required markings such as tax stamps,EN
+WHOSIS_000012,Prevalence of smoking any tobacco product among adults (&#8805;15 years) (%),EN
+WHOSIS_000013,Prevalence of current tobacco use among adolescents (13-15 years) (%),EN
+W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,EN
+W27_smokeless_prod_ban,The sale of all smokeless tobacco products is completely banned,EN
+W3_pc_front_B,Percentage of principal display area mandated to be covered by health warnings - front of other smoked tobacco packaging,EN
+W4_pc_back_A,Percentage of principal display area mandated to be covered by health warnings - back of cigarette packaging,EN
+W5_top_side_A,Health warnings on cigarette packaging must be placed at the top of the principal display areas of the package,EN
+W6_font_C,"Does the law mandate font style, font size and colour of health warnings on smokeless tobacco packaging?",EN
+W7_rotation_B,Are the health warnings on other smoked tobacco packaging rotating?,EN
+W7_rotation_C,Are the health warnings on smokeless tobacco packaging rotating?,EN
+W8_princ_langs_A,Are the health warnings on cigarette packaging written in the principal language(s) of the country?,EN
+NTCP_agcy,National agency for tobacco control exists,EN
+NCD_CCS_TOB_SVY,"Has conducted a recent, national adult risk factor survey covering tobacco use",EN
+E_compl_e14,Compliance with ban on appearance of tobacco products in TV and/or films (score),EN
+TOBACCO_MPOWER_E3_INDIRECTADBANSPLUS,"Tobacco Enforce bans: E3 indirect advertising, additional bans",EN
+NCD_CCS_TobPlan,Existence of operational policy/strategy/action plan to decrease tobacco use,EN
+Yth_curr_cig_smoking,Prevalence of current cigarette smoking among adolescents (%),EN
+TOBACCO_MPOWER_E2_INDIRECTADBANS,Tobacco Enforce bans: E2 indirect advertising,EN
+Yth_nonsmoked_svy_title,Name of latest youth prevalence survey (nonsmoked),EN
+TOBACCO_MPOWER_M4_SMOKELESSECIGARETTESSCHOOL,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes",EN
+TOBACCO_MPOWER_R_TAXADMINISTRATION,Tobacco Raise taxes: Tax administration,EN
+R_admin_unique_identifier,Tobacco tax administration: Unique identifier,EN
+Yth_nonsmoked_svy_yr,Year of latest youth prevalence survey (nonsmoked),EN
+P_compl_p5,Compliance with smoke-free indoor offices law (score),EN
+TOBACCO_MPOWER_M2_SMOKELESSECIGARETTES,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes",EN
+TOBACCO_MPOWER_W1B_TOBACCOSMOKED,Tobacco Warning: W1b smoked tobacco packaging health warnings,EN
+TOBACCO_MPOWER_R_EARMARKED,Tobacco Raise taxes:  Reported use of earmarked tobacco taxes,EN
+R_earmarking,Reported use of earmarked tobacco taxes,EN
+Rev_import,Tobacco tax revenues - import duties,EN
+TOBACCO_MPOWER_P2_SMOKEFREEPLACEDETAILS,"Tobacco MPOWER Protect people: P2 smoke-free places, additional characteristics",EN
+E23_vending_machines,Ban on tobacco vending machines,EN
+TOBACCO_MPOWER_W2B_TOBACCOSMOKED,"Tobacco Warning: W2b smoked tobacco packaging health warnings, other characteristics",EN
+Adult_curr_e-cig,"Archived, see TOBACCO_INDICATOR",EN
+R_Price_lowest_cost_estimate,Cheapest brand of cigarettes - price in currency reported,EN
+M_Est_cig_daily_std,Estimate of daily cigarette smoking prevalence (%) (age-standardized),EN
+TOB_R_PRICE,Retail price for tobacco and nicotine products,EN
+Adult_daily_smokeless,"Archived, see TOBACCO_INDICATOR",EN
+NCD_CCS_TOB_MGMT_GUIDE,Existence of evidence-based national guidelines/protocols/standards for the management of tobacco dependence,EN
+NTCP_govt_obj,Government objectives on tobacco control exist,EN
+Yth_curr_smokeless,Prevalence of current smokeless tobacco use among adolescents (%),EN
+Adult_curr_cig_smoking,"Archived, see TOBACCO_INDICATOR",EN
+TOBACCO_MPOWER_M3_TOBACCOUSESMOKINGSCHOOL,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking",EN
+Adult_curr_tob_use,"Archived, see TOBACCO_INDICATOR",EN
+R_type_variant,Most sold brand of other tobacco type,EN
+TOBACCO_MPOWER_E1_DIRECTADBANS,Tobacco Enforce bans: E1 direct advertising,EN
+TOBACCO_MPOWER_W2C_TOBACCOSMOKELESS,"Tobacco Warning: W2c smokeless tobacco packaging health warnings, other characteristics",EN
+P_comprehensive_subnat,Subnational smoking bans - at least one jurisdiction has a comprehensive ban in place,EN
+P_compl_p7,Compliance with smoke-free pubs and bars law (score),EN
+Yth_daily_cig_smoking,Prevalence of daily cigarette smoking among adolescents (%),EN
+Yth_nonsmoked_national,Representation of latest youth prevalence survey (nonsmoked),EN
+Adult_nonsmoked_national,"Archived, see TOBACCO_INDICATOR",EN
+R_Price_lowest_cost_ppp,Cheapest brand of cigarettes - price in PPP$,EN
+P_compl_p1,Compliance with smoke-free health-care facilities law (score),EN
+Yth_daily_e-cig,Prevalence of daily e-cigarette use among adolescents (%),EN
+Adult_curr_tob_smoking,"Archived, see TOBACCO_INDICATOR",EN
+NCD_CCS_TOB_TARGET,Existence of a national target on tobacco,EN
+TOBACCO_MPOWER_W3_MASSMEDIA,Tobacco Warning: W3 anti-tobacco mass-media campaigns,EN
+E_compl_e13,Compliance with ban on appearance of tobacco brands in TV and/or films (score),EN
+R_Price_mp_estimate_ppp,Most sold brand of cigarettes - price in PPP$,EN
+R_Price_lowest_cost_usd,Cheapest brand of cigarettes - price in US$ at official exchange rates,EN
+P_compl_p8,Compliance with smoke-free public transport law (score),EN
+P_compl_p4,Compliance with smoke-free government facilities law (score),EN
+W21_emissions_quant_A,Cigarette packaging and labelling must not display quantitative information on emission yields (such as tar nicotine and carbon monoxide) including when used as part of a brand name or trademark,EN
+TOBACCO_MPOWER_M3_PREVALENCE,"Tobacco Monitor: school-based national surveys, tobacco use, tobacco smoking, and cigarette smoking, prevalence",EN
+TOBACCO_MPOWER_W1A_CIGARETTES,Tobacco Warning: W1a cigarette packaging health warnings,EN
+R_afford_cat,"Affordability of cigarettes: category of change in the last 10 years (Yes (less affordable), No (more affordable), No change)",EN
+Yth_nonsmoked_age_grp,Age range of latest youth prevalence survey (nonsmoked),EN
+R_contains_nicotine,Cheapest breand of e-liquid contains nicotine or not,EN
+R_afford_inflation_adjusted_price_lcu,Inflation-adjusted prices for most sold brand of cigarettes: Price in local currency adjusted by year on year changes in average consumer prices in each country,EN
+TOBACCO_MPOWER_M2_PREVALENCE,"Tobacco Monitor: population-based national surveys, smokeless tobacco or e-cigarettes, prevalence",EN
+TOBACCO_MPOWER_R_TAXSTRUCTURE,Tobacco Raise taxes: Tobacco tax structure,EN
+Adult_svy_age_range,"Archived, see TOBACCO_INDICATOR",EN
+P_compl_p3,Compliance with smoke-free universities law (score),EN
+TOBACCO_MPOWER_R_TAXREVENUELATEST,"Tobacco Raise taxes: Annual tax revenues from tobacco products, latest reporting period",EN
+Adult_svy_national,"Archived, see TOBACCO_INDICATOR",EN
+TOBACCO_MPOWER_W2A_CIGARETTES,"Tobacco Warning: W2a cigarette packaging health warnings, other characteristics",EN
+Adult_nonsmoked_svy_title,"Archived, see TOBACCO_INDICATOR",EN
+R_admin_tax_stamps_cig,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on cigarettes",EN
+Yth_curr_tob_smoking,Prevalence of current tobacco smoking among adolescents (%),EN
+TOBACCO_MPOWER_M1_PREVALENCE,"Tobacco Monitor: population-based national surveys, tobacco use and smoking, prevalence",EN
+R_admin_tax_stamps_other,"Tobacco tax administration: Tax stamps, fiscal marks, banderole or other types of marking are applied on other tobacco products",EN
+Yth_curr_tob_use,Prevalence of current tobacco use among adolescents (%),EN
+R_admin_identifier_track_and_trace,Tobacco tax administration: Marking/unique identifier contains data for track and tracing purposes,EN
+M_Est_smk_curr,Estimate of current tobacco smoking prevalence (%),EN
+Yth_curr_e-cig,Prevalence of current e-cigarette use among adolescents (%),EN
+Adult_nonsmoked_svy_yr,"Archived, see TOBACCO_INDICATOR",EN
+R_admin_duty_free_banned,Tobacco tax administration: Sales of duty (or excise) free cigarettes banned,EN
+P_compl_all_sfe,Overall compliance with regulations on smoke-free environments (score),EN
+R_min_price_policy,Tobacco tax structure: A minimum price policy is implemented,EN
+TOBACCO_MPOWER_R_INFLATIONADJUSTEDPRICES,Tobacco Raise taxes: Inflation-adjusted prices for most sold brand of cigarettes,EN
+Yth_daily_tob_smoking,Prevalence of daily tobacco smoking among adolescents (%),EN
+R_afford_inflation_adjusted_price_ppp,Inflation-adjusted prices for most sold brand of cigarettes: Prices in purchasing power parity adjusted by year on year changes in average consumer prices in the United States of America,EN
+TOBACCO_MPOWER_W1C_TOBACCOSMOKELESS,Tobacco Warning: W1c smokeless tobacco packaging health warnings,EN
+Rev_other,Tobacco tax revenues - other,EN
+M_Est_smk_daily,Estimate of daily tobacco smoking prevalence (%),EN
+E17b_csr_promo_self,Ban on tobacco companies/the tobacco industry publicizing their CSR activities,EN
+TOBACCO_MPOWER_M1_TOBACCOUSESMOKING,"Tobacco Monitor: population-based national surveys, tobacco use and smoking",EN
+Yth_daily_tob_use,Prevalence of daily tobacco use among adolescents (%),EN
+R_afford_cat_2,Affordability of cigarettes: category of change over past 2 years,EN
+M_Est_cig_curr_users,"Number of current cigarette smokers, estimate",EN
+NCD_CCS_Nicotine,General availability of nicotine replacement therapy in the public health sector,EN
+TOBACCO_MPOWER_R_PRICE,Tobacco Raise taxes: Retail price for tobacco and nicotine products,EN
+R_Price_mp_estimate_usd,Most sold brand of cigarettes - price in US$ at official exchange rates,EN
+TOBACCO_MPOWER_R_TAXREVENUEPREVIOUS,"Tobacco Raise taxes: Annual tax revenues from tobacco products, previous reporting period",EN
+Adult_daily_cig_smoking,"Archived, see TOBACCO_INDICATOR",EN
+Adult_daily_tob_use,"Archived, see TOBACCO_INDICATOR",EN
+M_Est_smk_curr_std,Estimate of current tobacco smoking prevalence (%) (age-standardized),EN
+Adult_daily_tob_smoking,"Archived, see TOBACCO_INDICATOR",EN
+M_Est_tob_daily_std,Estimate of daily tobacco use prevalence (%) (age-standardized),EN
+Adult_daily_e-cig,"Archived, see TOBACCO_INDICATOR",EN
+NTCP_govt_exp,Annual budget for tobacco control in currency reported,EN
+TOBACCO_MPOWER_O1_TREATMENTSUPPORT,Tobacco Offer help: O1 Support for treatment of tobacco dependence / Availability of smoking cessation support,EN
+M_Est_smk_curr_users,"Number of current tobacco smokers, estimate",EN
+Adult_curr_smokeless,"Archived, see TOBACCO_INDICATOR",EN
+E22_subnational_authority_exists,"Subnational bans on tobacco advertising, promotion and sponsorship authority exists",EN
+R_admin_overt_marking,Tobacco tax administration: Marking is overt,EN
+R_afford_price_gap_decreased,Tobacco tax structure: Price gap decreased over the last two years (cheapest brand of cigarettes versus the premium brand),EN
+TOBACCO_MPOWER_P1_SMOKEFREEPLACES,Tobacco MPOWER Protect people: P1 smoke-free places (national legislation),EN
+Yth_daily_smokeless,Prevalence of daily smokeless tobacco use among adolescents (%),EN
+Adult_nonsmoked_age_grp,"Archived, see TOBACCO_INDICATOR",EN
+TOBACCO_MPOWER_R_AFFORDABILITY,Tobacco Raise taxes: Affordability,EN
+P_compl_p6,Compliance with smoke-free restaurants law (score),EN
+PRISON_F1_TOBACCO_TOT,In-prison people who currently use tobacco  (number of prisoners),EN
+E_compl_e12,Compliance with ban on indentifying non-tobacco products with tobacco brand names (score),EN
+R_admin_covert_marking,Tobacco tax administration: Marking is covert,EN
+M_Est_cig_curr_std,Estimate of current cigarette smoking prevalence (%) (age-standardized),EN
+TOBACCO_MPOWER_M4_PREVALENCE,"Tobacco Monitor: school-based national surveys, smokeless tobacco or e-cigarettes, prevalence",EN
+P_compl_p2,Compliance with smoke-free education facilities except universities law (score),EN
+Adult_survey_title,"Archived, see TOBACCO_INDICATOR",EN
+E17c_csr_promo_others,Ban on entities other than tobacco companies/the tobacco industry publicizing the CSR activities of the tobacco companies/industry,EN
+TOBACCO_MPOWER_R_TAX,Tobacco Raise taxes: National taxes for tobacco and nicotine products,EN
+M_Est_tob_curr_users,"Number of current of tobacco users, estimate",EN
+M_Est_smk_daily_std,Estimate of daily tobacco smoking prevalence (%) (age-standardized),EN
+TOBACCO_MPOWER_OVERVIEW,"Tobacco MPOWER overview: Monitor, Protect people, Offer help, Warn of dangers, Enforce bans, Raise taxes",EN
+TOBACCO_MPOWER_O2_MEDICATIONAVAILABILITY,Tobacco Offer help: O2 Availability of tobacco cessation medications,EN
+Adult_svy_yr,"Archived, see TOBACCO_INDICATOR",EN
+M_Est_tob_curr_std,Estimate of current tobacco use prevalence (%) (age-standardized),EN
+TOBACCO_MPOWER_NTCP,Tobacco MPOWER: National tobacco control programmes (NTCP),EN
+E_compl_e11,Compliance with ban on use of brand name of non-tobacco product for tobacco product (score),EN

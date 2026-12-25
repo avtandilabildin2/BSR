@@ -1,0 +1,391 @@
+country_code,country,year,indicator_code,indicator_name,value_pct
+KAZ,Kazakhstan,2025,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2024,SH.PRV.SMOK,tobacco_use_total_pct_15plus,21.1
+KAZ,Kazakhstan,2023,SH.PRV.SMOK,tobacco_use_total_pct_15plus,21.7
+KAZ,Kazakhstan,2022,SH.PRV.SMOK,tobacco_use_total_pct_15plus,22.1
+KAZ,Kazakhstan,2021,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2020,SH.PRV.SMOK,tobacco_use_total_pct_15plus,23.0
+KAZ,Kazakhstan,2019,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2018,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2017,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2016,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2015,SH.PRV.SMOK,tobacco_use_total_pct_15plus,25.6
+KAZ,Kazakhstan,2014,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2013,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2012,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2011,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2010,SH.PRV.SMOK,tobacco_use_total_pct_15plus,28.4
+KAZ,Kazakhstan,2009,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2008,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2007,SH.PRV.SMOK,tobacco_use_total_pct_15plus,30.2
+KAZ,Kazakhstan,2006,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2005,SH.PRV.SMOK,tobacco_use_total_pct_15plus,31.4
+KAZ,Kazakhstan,2004,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2003,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2002,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2001,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KAZ,Kazakhstan,2000,SH.PRV.SMOK,tobacco_use_total_pct_15plus,35.1
+KGZ,Kyrgyz Republic,2025,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2024,SH.PRV.SMOK,tobacco_use_total_pct_15plus,22.2
+KGZ,Kyrgyz Republic,2023,SH.PRV.SMOK,tobacco_use_total_pct_15plus,22.6
+KGZ,Kyrgyz Republic,2022,SH.PRV.SMOK,tobacco_use_total_pct_15plus,23.0
+KGZ,Kyrgyz Republic,2021,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2020,SH.PRV.SMOK,tobacco_use_total_pct_15plus,23.7
+KGZ,Kyrgyz Republic,2019,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2018,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2017,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2016,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2015,SH.PRV.SMOK,tobacco_use_total_pct_15plus,25.7
+KGZ,Kyrgyz Republic,2014,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2013,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2012,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2011,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2010,SH.PRV.SMOK,tobacco_use_total_pct_15plus,28.1
+KGZ,Kyrgyz Republic,2009,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2008,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2007,SH.PRV.SMOK,tobacco_use_total_pct_15plus,29.5
+KGZ,Kyrgyz Republic,2006,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2005,SH.PRV.SMOK,tobacco_use_total_pct_15plus,30.6
+KGZ,Kyrgyz Republic,2004,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2003,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2002,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2001,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+KGZ,Kyrgyz Republic,2000,SH.PRV.SMOK,tobacco_use_total_pct_15plus,33.4
+TJK,Tajikistan,2025,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2024,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2023,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2022,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2021,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2020,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2019,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2018,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2017,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2016,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2015,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2014,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2013,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2012,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2011,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2010,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2009,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2008,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2007,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2006,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2005,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2004,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2003,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2002,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2001,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TJK,Tajikistan,2000,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2025,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2024,SH.PRV.SMOK,tobacco_use_total_pct_15plus,5.4
+TKM,Turkmenistan,2023,SH.PRV.SMOK,tobacco_use_total_pct_15plus,5.6
+TKM,Turkmenistan,2022,SH.PRV.SMOK,tobacco_use_total_pct_15plus,5.8
+TKM,Turkmenistan,2021,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2020,SH.PRV.SMOK,tobacco_use_total_pct_15plus,6.3
+TKM,Turkmenistan,2019,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2018,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2017,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2016,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2015,SH.PRV.SMOK,tobacco_use_total_pct_15plus,7.7
+TKM,Turkmenistan,2014,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2013,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2012,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2011,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2010,SH.PRV.SMOK,tobacco_use_total_pct_15plus,9.4
+TKM,Turkmenistan,2009,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2008,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2007,SH.PRV.SMOK,tobacco_use_total_pct_15plus,10.7
+TKM,Turkmenistan,2006,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2005,SH.PRV.SMOK,tobacco_use_total_pct_15plus,11.6
+TKM,Turkmenistan,2004,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2003,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2002,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2001,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+TKM,Turkmenistan,2000,SH.PRV.SMOK,tobacco_use_total_pct_15plus,14.4
+UZB,Uzbekistan,2025,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2024,SH.PRV.SMOK,tobacco_use_total_pct_15plus,16.3
+UZB,Uzbekistan,2023,SH.PRV.SMOK,tobacco_use_total_pct_15plus,16.6
+UZB,Uzbekistan,2022,SH.PRV.SMOK,tobacco_use_total_pct_15plus,17.0
+UZB,Uzbekistan,2021,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2020,SH.PRV.SMOK,tobacco_use_total_pct_15plus,17.7
+UZB,Uzbekistan,2019,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2018,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2017,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2016,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2015,SH.PRV.SMOK,tobacco_use_total_pct_15plus,19.8
+UZB,Uzbekistan,2014,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2013,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2012,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2011,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2010,SH.PRV.SMOK,tobacco_use_total_pct_15plus,22.4
+UZB,Uzbekistan,2009,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2008,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2007,SH.PRV.SMOK,tobacco_use_total_pct_15plus,24.3
+UZB,Uzbekistan,2006,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2005,SH.PRV.SMOK,tobacco_use_total_pct_15plus,25.6
+UZB,Uzbekistan,2004,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2003,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2002,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2001,SH.PRV.SMOK,tobacco_use_total_pct_15plus,
+UZB,Uzbekistan,2000,SH.PRV.SMOK,tobacco_use_total_pct_15plus,28.9
+KAZ,Kazakhstan,2025,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2024,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,35.4
+KAZ,Kazakhstan,2023,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,36.4
+KAZ,Kazakhstan,2022,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,37.2
+KAZ,Kazakhstan,2021,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2020,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,38.7
+KAZ,Kazakhstan,2019,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2018,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2017,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2016,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2015,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,43.5
+KAZ,Kazakhstan,2014,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2013,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2012,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2011,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2010,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,48.7
+KAZ,Kazakhstan,2009,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2008,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2007,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,52.0
+KAZ,Kazakhstan,2006,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2005,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,54.2
+KAZ,Kazakhstan,2004,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2003,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2002,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2001,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KAZ,Kazakhstan,2000,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,60.9
+KGZ,Kyrgyz Republic,2025,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2024,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,41.2
+KGZ,Kyrgyz Republic,2023,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,42.1
+KGZ,Kyrgyz Republic,2022,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,42.8
+KGZ,Kyrgyz Republic,2021,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2020,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,44.3
+KGZ,Kyrgyz Republic,2019,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2018,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2017,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2016,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2015,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,48.4
+KGZ,Kyrgyz Republic,2014,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2013,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2012,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2011,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2010,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,53.2
+KGZ,Kyrgyz Republic,2009,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2008,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2007,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,56.1
+KGZ,Kyrgyz Republic,2006,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2005,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,58.4
+KGZ,Kyrgyz Republic,2004,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2003,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2002,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2001,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+KGZ,Kyrgyz Republic,2000,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,64.0
+TJK,Tajikistan,2025,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2024,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2023,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2022,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2021,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2020,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2019,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2018,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2017,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2016,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2015,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2014,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2013,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2012,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2011,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2010,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2009,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2008,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2007,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2006,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2005,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2004,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2003,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2002,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2001,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TJK,Tajikistan,2000,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2025,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2024,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,10.3
+TKM,Turkmenistan,2023,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,10.7
+TKM,Turkmenistan,2022,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,11.1
+TKM,Turkmenistan,2021,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2020,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,12.1
+TKM,Turkmenistan,2019,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2018,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2017,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2016,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2015,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,14.8
+TKM,Turkmenistan,2014,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2013,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2012,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2011,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2010,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,18.2
+TKM,Turkmenistan,2009,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2008,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2007,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,20.7
+TKM,Turkmenistan,2006,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2005,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,22.6
+TKM,Turkmenistan,2004,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2003,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2002,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2001,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+TKM,Turkmenistan,2000,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,28.2
+UZB,Uzbekistan,2025,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2024,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,31.6
+UZB,Uzbekistan,2023,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,32.2
+UZB,Uzbekistan,2022,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,32.9
+UZB,Uzbekistan,2021,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2020,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,34.3
+UZB,Uzbekistan,2019,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2018,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2017,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2016,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2015,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,38.5
+UZB,Uzbekistan,2014,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2013,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2012,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2011,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2010,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,43.5
+UZB,Uzbekistan,2009,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2008,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2007,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,47.2
+UZB,Uzbekistan,2006,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2005,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,49.6
+UZB,Uzbekistan,2004,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2003,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2002,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2001,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,
+UZB,Uzbekistan,2000,SH.PRV.SMOK.MA,tobacco_use_male_pct_15plus,56.1
+KAZ,Kazakhstan,2025,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2024,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,6.8
+KAZ,Kazakhstan,2023,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,6.9
+KAZ,Kazakhstan,2022,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,7.0
+KAZ,Kazakhstan,2021,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2020,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,7.2
+KAZ,Kazakhstan,2019,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2018,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2017,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2016,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2015,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,7.7
+KAZ,Kazakhstan,2014,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2013,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2012,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2011,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2010,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,8.1
+KAZ,Kazakhstan,2009,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2008,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2007,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,8.5
+KAZ,Kazakhstan,2006,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2005,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,8.6
+KAZ,Kazakhstan,2004,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2003,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2002,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2001,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KAZ,Kazakhstan,2000,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,9.2
+KGZ,Kyrgyz Republic,2025,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2024,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,3.2
+KGZ,Kyrgyz Republic,2023,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,3.1
+KGZ,Kyrgyz Republic,2022,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,3.1
+KGZ,Kyrgyz Republic,2021,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2020,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,3.1
+KGZ,Kyrgyz Republic,2019,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2018,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2017,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2016,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2015,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,3.0
+KGZ,Kyrgyz Republic,2014,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2013,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2012,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2011,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2010,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,2.9
+KGZ,Kyrgyz Republic,2009,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2008,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2007,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,2.9
+KGZ,Kyrgyz Republic,2006,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2005,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,2.8
+KGZ,Kyrgyz Republic,2004,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2003,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2002,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2001,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+KGZ,Kyrgyz Republic,2000,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,2.8
+TJK,Tajikistan,2025,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2024,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2023,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2022,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2021,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2020,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2019,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2018,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2017,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2016,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2015,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2014,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2013,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2012,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2011,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2010,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2009,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2008,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2007,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2006,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2005,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2004,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2003,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2002,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2001,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TJK,Tajikistan,2000,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2025,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2024,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.5
+TKM,Turkmenistan,2023,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.5
+TKM,Turkmenistan,2022,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.5
+TKM,Turkmenistan,2021,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2020,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.5
+TKM,Turkmenistan,2019,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2018,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2017,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2016,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2015,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.5
+TKM,Turkmenistan,2014,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2013,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2012,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2011,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2010,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.6
+TKM,Turkmenistan,2009,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2008,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2007,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.6
+TKM,Turkmenistan,2006,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2005,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.7
+TKM,Turkmenistan,2004,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2003,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2002,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2001,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+TKM,Turkmenistan,2000,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,0.7
+UZB,Uzbekistan,2025,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2024,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.0
+UZB,Uzbekistan,2023,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.0
+UZB,Uzbekistan,2022,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.1
+UZB,Uzbekistan,2021,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2020,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.1
+UZB,Uzbekistan,2019,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2018,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2017,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2016,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2015,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.2
+UZB,Uzbekistan,2014,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2013,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2012,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2011,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2010,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.4
+UZB,Uzbekistan,2009,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2008,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2007,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.5
+UZB,Uzbekistan,2006,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2005,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.5
+UZB,Uzbekistan,2004,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2003,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2002,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2001,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,
+UZB,Uzbekistan,2000,SH.PRV.SMOK.FE,tobacco_use_female_pct_15plus,1.7

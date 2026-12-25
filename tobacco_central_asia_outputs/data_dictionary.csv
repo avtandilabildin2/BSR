@@ -1,0 +1,8 @@
+field,description,source
+country_code,ISO3 country code / Код страны ISO3,WHO / World Bank
+country,Country name / Название страны,WHO / World Bank
+year,Observation year / Год наблюдения,WHO / World Bank
+value,Reported indicator value; unit depends on indicator / Значение показателя; единица зависит от индикатора,WHO
+sex_dimension,"Sex dimension where supplied / Пол, если указан",WHO
+age_dimension,"Age dimension where supplied / Возраст, если указан",WHO
+indicator_code,WHO indicator code / Код показателя ВОЗ,WHO

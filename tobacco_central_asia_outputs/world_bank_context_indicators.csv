@@ -1,0 +1,521 @@
+country_code,country,year,indicator_name,value
+KAZ,Kazakhstan,2025,gdp_per_capita_current_usd,14692.1331757237
+KAZ,Kazakhstan,2024,gdp_per_capita_current_usd,14154.6324958076
+KAZ,Kazakhstan,2023,gdp_per_capita_current_usd,12879.4275257974
+KAZ,Kazakhstan,2022,gdp_per_capita_current_usd,11255.3396437881
+KAZ,Kazakhstan,2021,gdp_per_capita_current_usd,9983.60103576902
+KAZ,Kazakhstan,2020,gdp_per_capita_current_usd,8781.50797787648
+KAZ,Kazakhstan,2019,gdp_per_capita_current_usd,9457.12614657136
+KAZ,Kazakhstan,2018,gdp_per_capita_current_usd,9472.48527327758
+KAZ,Kazakhstan,2017,gdp_per_capita_current_usd,8943.08416791984
+KAZ,Kazakhstan,2016,gdp_per_capita_current_usd,7475.56688689424
+KAZ,Kazakhstan,2015,gdp_per_capita_current_usd,10196.1226255982
+KAZ,Kazakhstan,2014,gdp_per_capita_current_usd,12427.7094576939
+KAZ,Kazakhstan,2013,gdp_per_capita_current_usd,13478.459627612
+KAZ,Kazakhstan,2012,gdp_per_capita_current_usd,12018.7966527993
+KAZ,Kazakhstan,2011,gdp_per_capita_current_usd,11287.1464926039
+KAZ,Kazakhstan,2010,gdp_per_capita_current_usd,8793.07589980782
+KAZ,Kazakhstan,2009,gdp_per_capita_current_usd,6938.01175663001
+KAZ,Kazakhstan,2008,gdp_per_capita_current_usd,8123.54705891736
+KAZ,Kazakhstan,2007,gdp_per_capita_current_usd,6449.43931096532
+KAZ,Kazakhstan,2006,gdp_per_capita_current_usd,5030.13494711519
+KAZ,Kazakhstan,2005,gdp_per_capita_current_usd,3577.35804001782
+KAZ,Kazakhstan,2004,gdp_per_capita_current_usd,2722.47407755402
+KAZ,Kazakhstan,2003,gdp_per_capita_current_usd,1958.02050246511
+KAZ,Kazakhstan,2002,gdp_per_capita_current_usd,1573.55219932325
+KAZ,Kazakhstan,2001,gdp_per_capita_current_usd,1422.27331810957
+KAZ,Kazakhstan,2000,gdp_per_capita_current_usd,1180.0444563226
+KGZ,Kyrgyz Republic,2025,gdp_per_capita_current_usd,3080.96893823359
+KGZ,Kyrgyz Republic,2024,gdp_per_capita_current_usd,2514.81066933171
+KGZ,Kyrgyz Republic,2023,gdp_per_capita_current_usd,2138.22210211478
+KGZ,Kyrgyz Republic,2022,gdp_per_capita_current_usd,1739.72018344174
+KGZ,Kyrgyz Republic,2021,gdp_per_capita_current_usd,1349.99730650542
+KGZ,Kyrgyz Republic,2020,gdp_per_capita_current_usd,1229.51766602907
+KGZ,Kyrgyz Republic,2019,gdp_per_capita_current_usd,1421.99927504102
+KGZ,Kyrgyz Republic,2018,gdp_per_capita_current_usd,1283.5203037417
+KGZ,Kyrgyz Republic,2017,gdp_per_capita_current_usd,1221.39046807082
+KGZ,Kyrgyz Republic,2016,gdp_per_capita_current_usd,1103.27489428412
+KGZ,Kyrgyz Republic,2015,gdp_per_capita_current_usd,1105.65193844261
+KGZ,Kyrgyz Republic,2014,gdp_per_capita_current_usd,1264.52668823891
+KGZ,Kyrgyz Republic,2013,gdp_per_capita_current_usd,1269.66303464348
+KGZ,Kyrgyz Republic,2012,gdp_per_capita_current_usd,1168.62244675446
+KGZ,Kyrgyz Republic,2011,gdp_per_capita_current_usd,1117.40174350185
+KGZ,Kyrgyz Republic,2010,gdp_per_capita_current_usd,876.954476440354
+KGZ,Kyrgyz Republic,2009,gdp_per_capita_current_usd,870.198894546917
+KGZ,Kyrgyz Republic,2008,gdp_per_capita_current_usd,966.388569370494
+KGZ,Kyrgyz Republic,2007,gdp_per_capita_current_usd,721.771577544361
+KGZ,Kyrgyz Republic,2006,gdp_per_capita_current_usd,543.113512472219
+KGZ,Kyrgyz Republic,2005,gdp_per_capita_current_usd,476.548193640077
+KGZ,Kyrgyz Republic,2004,gdp_per_capita_current_usd,433.233873286
+KGZ,Kyrgyz Republic,2003,gdp_per_capita_current_usd,380.505828812441
+KGZ,Kyrgyz Republic,2002,gdp_per_capita_current_usd,321.726775366804
+KGZ,Kyrgyz Republic,2001,gdp_per_capita_current_usd,308.41129550148
+KGZ,Kyrgyz Republic,2000,gdp_per_capita_current_usd,279.621738464365
+TJK,Tajikistan,2025,gdp_per_capita_current_usd,1637.2542942547
+TJK,Tajikistan,2024,gdp_per_capita_current_usd,1362.02559981695
+TJK,Tajikistan,2023,gdp_per_capita_current_usd,1178.47990060249
+TJK,Tajikistan,2022,gdp_per_capita_current_usd,1052.17949484894
+TJK,Tajikistan,2021,gdp_per_capita_current_usd,896.748053372182
+TJK,Tajikistan,2020,gdp_per_capita_current_usd,834.311715460625
+TJK,Tajikistan,2019,gdp_per_capita_current_usd,871.022372934846
+TJK,Tajikistan,2018,gdp_per_capita_current_usd,834.288404578801
+TJK,Tajikistan,2017,gdp_per_capita_current_usd,829.45714764957
+TJK,Tajikistan,2016,gdp_per_capita_current_usd,788.710481734485
+TJK,Tajikistan,2015,gdp_per_capita_current_usd,956.916310930656
+TJK,Tajikistan,2014,gdp_per_capita_current_usd,1081.54402932039
+TJK,Tajikistan,2013,gdp_per_capita_current_usd,1028.19704279396
+TJK,Tajikistan,2012,gdp_per_capita_current_usd,952.452819695469
+TJK,Tajikistan,2011,gdp_per_capita_current_usd,833.601978202852
+TJK,Tajikistan,2010,gdp_per_capita_current_usd,737.338883219356
+TJK,Tajikistan,2009,gdp_per_capita_current_usd,664.795655734657
+TJK,Tajikistan,2008,gdp_per_capita_current_usd,703.327375898643
+TJK,Tajikistan,2007,gdp_per_capita_current_usd,516.997210618914
+TJK,Tajikistan,2006,gdp_per_capita_current_usd,401.018403316427
+TJK,Tajikistan,2005,gdp_per_capita_current_usd,333.927150941684
+TJK,Tajikistan,2004,gdp_per_capita_current_usd,305.745158587502
+TJK,Tajikistan,2003,gdp_per_capita_current_usd,233.58124845289
+TJK,Tajikistan,2002,gdp_per_capita_current_usd,186.951638285222
+TJK,Tajikistan,2001,gdp_per_capita_current_usd,168.676285365186
+TJK,Tajikistan,2000,gdp_per_capita_current_usd,136.925716400723
+TKM,Turkmenistan,2025,gdp_per_capita_current_usd,6540.17876401136
+TKM,Turkmenistan,2024,gdp_per_capita_current_usd,5904.25772576512
+TKM,Turkmenistan,2023,gdp_per_capita_current_usd,5298.46421949276
+TKM,Turkmenistan,2022,gdp_per_capita_current_usd,5198.18947409551
+TKM,Turkmenistan,2021,gdp_per_capita_current_usd,3713.20113171765
+TKM,Turkmenistan,2020,gdp_per_capita_current_usd,3935.37749365223
+TKM,Turkmenistan,2019,gdp_per_capita_current_usd,4365.1152919542
+TKM,Turkmenistan,2018,gdp_per_capita_current_usd,3911.98557297865
+TKM,Turkmenistan,2017,gdp_per_capita_current_usd,5125.54920055808
+TKM,Turkmenistan,2016,gdp_per_capita_current_usd,5238.00827202546
+TKM,Turkmenistan,2015,gdp_per_capita_current_usd,5759.497903834
+TKM,Turkmenistan,2014,gdp_per_capita_current_usd,7164.14536184006
+TKM,Turkmenistan,2013,gdp_per_capita_current_usd,6599.64529055481
+TKM,Turkmenistan,2012,gdp_per_capita_current_usd,6053.8748468749
+TKM,Turkmenistan,2011,gdp_per_capita_current_usd,5143.61929334647
+TKM,Turkmenistan,2010,gdp_per_capita_current_usd,4058.53937000739
+TKM,Turkmenistan,2009,gdp_per_capita_current_usd,3707.97850699617
+TKM,Turkmenistan,2008,gdp_per_capita_current_usd,3605.50395120549
+TKM,Turkmenistan,2007,gdp_per_capita_current_usd,2414.96071986964
+TKM,Turkmenistan,2006,gdp_per_capita_current_usd,1996.59310717308
+TKM,Turkmenistan,2005,gdp_per_capita_current_usd,1604.01618452312
+TKM,Turkmenistan,2004,gdp_per_capita_current_usd,1379.23009682692
+TKM,Turkmenistan,2003,gdp_per_capita_current_usd,1228.94870289404
+TKM,Turkmenistan,2002,gdp_per_capita_current_usd,935.540801478466
+TKM,Turkmenistan,2001,gdp_per_capita_current_usd,756.034976276398
+TKM,Turkmenistan,2000,gdp_per_capita_current_usd,633.835487638011
+UZB,Uzbekistan,2025,gdp_per_capita_current_usd,3968.2720079072
+UZB,Uzbekistan,2024,gdp_per_capita_current_usd,3337.45492058664
+UZB,Uzbekistan,2023,gdp_per_capita_current_usd,3015.97705069457
+UZB,Uzbekistan,2022,gdp_per_capita_current_usd,2698.60262953369
+UZB,Uzbekistan,2021,gdp_per_capita_current_usd,2370.36480555669
+UZB,Uzbekistan,2020,gdp_per_capita_current_usd,2087.96374711792
+UZB,Uzbekistan,2019,gdp_per_capita_current_usd,2128.66067138334
+UZB,Uzbekistan,2018,gdp_per_capita_current_usd,1894.09088741408
+UZB,Uzbekistan,2017,gdp_per_capita_current_usd,2271.4730109511
+UZB,Uzbekistan,2016,gdp_per_capita_current_usd,3128.42307170099
+UZB,Uzbekistan,2015,gdp_per_capita_current_usd,3172.89899391083
+UZB,Uzbekistan,2014,gdp_per_capita_current_usd,3021.00331668049
+UZB,Uzbekistan,2013,gdp_per_capita_current_usd,2781.38869470315
+UZB,Uzbekistan,2012,gdp_per_capita_current_usd,2573.95586785056
+UZB,Uzbekistan,2011,gdp_per_capita_current_usd,2338.55462817306
+UZB,Uzbekistan,2010,gdp_per_capita_current_usd,1956.78127255673
+UZB,Uzbekistan,2009,gdp_per_capita_current_usd,1205.7993547038
+UZB,Uzbekistan,2008,gdp_per_capita_current_usd,1074.72928796701
+UZB,Uzbekistan,2007,gdp_per_capita_current_usd,824.028192334768
+UZB,Uzbekistan,2006,gdp_per_capita_current_usd,649.118167003925
+UZB,Uzbekistan,2005,gdp_per_capita_current_usd,542.835808692209
+UZB,Uzbekistan,2004,gdp_per_capita_current_usd,462.171492867885
+UZB,Uzbekistan,2003,gdp_per_capita_current_usd,394.164028897235
+UZB,Uzbekistan,2002,gdp_per_capita_current_usd,381.409296889283
+UZB,Uzbekistan,2001,gdp_per_capita_current_usd,454.415812256778
+UZB,Uzbekistan,2000,gdp_per_capita_current_usd,555.149231099186
+KAZ,Kazakhstan,2025,urban_population_pct,62.3855569507987
+KAZ,Kazakhstan,2024,urban_population_pct,62.072531584162
+KAZ,Kazakhstan,2023,urban_population_pct,61.7560919499181
+KAZ,Kazakhstan,2022,urban_population_pct,61.444157327248
+KAZ,Kazakhstan,2021,urban_population_pct,61.030254280267
+KAZ,Kazakhstan,2020,urban_population_pct,59.9871193541692
+KAZ,Kazakhstan,2019,urban_population_pct,59.0832474269546
+KAZ,Kazakhstan,2018,urban_population_pct,58.2388038921695
+KAZ,Kazakhstan,2017,urban_population_pct,57.4586448748837
+KAZ,Kazakhstan,2016,urban_population_pct,56.7476265001667
+KAZ,Kazakhstan,2015,urban_population_pct,56.1106048930882
+KAZ,Kazakhstan,2014,urban_population_pct,55.5524361787178
+KAZ,Kazakhstan,2013,urban_population_pct,55.0779764821252
+KAZ,Kazakhstan,2012,urban_population_pct,54.69208192838
+KAZ,Kazakhstan,2011,urban_population_pct,54.3996086425518
+KAZ,Kazakhstan,2010,urban_population_pct,54.2054127497102
+KAZ,Kazakhstan,2009,urban_population_pct,54.1167144748885
+KAZ,Kazakhstan,2008,urban_population_pct,54.1287736358813
+KAZ,Kazakhstan,2007,urban_population_pct,54.2346203341799
+KAZ,Kazakhstan,2006,urban_population_pct,54.4137278108953
+KAZ,Kazakhstan,2005,urban_population_pct,54.6481873472392
+KAZ,Kazakhstan,2004,urban_population_pct,54.9200902244233
+KAZ,Kazakhstan,2003,urban_population_pct,55.2115277236592
+KAZ,Kazakhstan,2002,urban_population_pct,55.5045911261585
+KAZ,Kazakhstan,2001,urban_population_pct,55.7813717131331
+KAZ,Kazakhstan,2000,urban_population_pct,56.0239607657944
+KGZ,Kyrgyz Republic,2025,urban_population_pct,34.7463537261057
+KGZ,Kyrgyz Republic,2024,urban_population_pct,34.7219977865937
+KGZ,Kyrgyz Republic,2023,urban_population_pct,34.706439175362
+KGZ,Kyrgyz Republic,2022,urban_population_pct,34.7003053497743
+KGZ,Kyrgyz Republic,2021,urban_population_pct,34.7521210171204
+KGZ,Kyrgyz Republic,2020,urban_population_pct,34.8174315392111
+KGZ,Kyrgyz Republic,2019,urban_population_pct,34.8805205758044
+KGZ,Kyrgyz Republic,2018,urban_population_pct,34.9408997219466
+KGZ,Kyrgyz Republic,2017,urban_population_pct,34.9980805726839
+KGZ,Kyrgyz Republic,2016,urban_population_pct,35.0515747230627
+KGZ,Kyrgyz Republic,2015,urban_population_pct,35.1008937681291
+KGZ,Kyrgyz Republic,2014,urban_population_pct,35.1455493029297
+KGZ,Kyrgyz Republic,2013,urban_population_pct,35.1850529225105
+KGZ,Kyrgyz Republic,2012,urban_population_pct,35.218916221918
+KGZ,Kyrgyz Republic,2011,urban_population_pct,35.2466507961984
+KGZ,Kyrgyz Republic,2010,urban_population_pct,35.267768240398
+KGZ,Kyrgyz Republic,2009,urban_population_pct,35.2815523593591
+KGZ,Kyrgyz Republic,2008,urban_population_pct,35.2897130588983
+KGZ,Kyrgyz Republic,2007,urban_population_pct,35.2954926466692
+KGZ,Kyrgyz Republic,2006,urban_population_pct,35.2997926803498
+KGZ,Kyrgyz Republic,2005,urban_population_pct,35.3030968124082
+KGZ,Kyrgyz Republic,2004,urban_population_pct,35.3058886953128
+KGZ,Kyrgyz Republic,2003,urban_population_pct,35.3086519815317
+KGZ,Kyrgyz Republic,2002,urban_population_pct,35.3118703235333
+KGZ,Kyrgyz Republic,2001,urban_population_pct,35.3160273737858
+KGZ,Kyrgyz Republic,2000,urban_population_pct,35.3216067847574
+TJK,Tajikistan,2025,urban_population_pct,26.16476270853
+TJK,Tajikistan,2024,urban_population_pct,26.1788063651548
+TJK,Tajikistan,2023,urban_population_pct,26.1890127571429
+TJK,Tajikistan,2022,urban_population_pct,26.1957126615618
+TJK,Tajikistan,2021,urban_population_pct,26.1991525151375
+TJK,Tajikistan,2020,urban_population_pct,26.1925442328719
+TJK,Tajikistan,2019,urban_population_pct,26.1300735473633
+TJK,Tajikistan,2018,urban_population_pct,26.2338752746582
+TJK,Tajikistan,2017,urban_population_pct,26.2731513977051
+TJK,Tajikistan,2016,urban_population_pct,26.3718509674072
+TJK,Tajikistan,2015,urban_population_pct,26.478832244873
+TJK,Tajikistan,2014,urban_population_pct,26.5633735656738
+TJK,Tajikistan,2013,urban_population_pct,26.4883155822754
+TJK,Tajikistan,2012,urban_population_pct,26.4102249145508
+TJK,Tajikistan,2011,urban_population_pct,26.4792213439941
+TJK,Tajikistan,2010,urban_population_pct,26.5274312963978
+TJK,Tajikistan,2009,urban_population_pct,26.529186594207
+TJK,Tajikistan,2008,urban_population_pct,26.5306015116451
+TJK,Tajikistan,2007,urban_population_pct,26.5315339938424
+TJK,Tajikistan,2006,urban_population_pct,26.5321180842215
+TJK,Tajikistan,2005,urban_population_pct,26.5324878262051
+TJK,Tajikistan,2004,urban_population_pct,26.5327772632159
+TJK,Tajikistan,2003,urban_population_pct,26.5331204386766
+TJK,Tajikistan,2002,urban_population_pct,26.5336513960096
+TJK,Tajikistan,2001,urban_population_pct,26.5345041786379
+TJK,Tajikistan,2000,urban_population_pct,26.5355104669232
+TKM,Turkmenistan,2025,urban_population_pct,47.1053608253747
+TKM,Turkmenistan,2024,urban_population_pct,47.0875253910294
+TKM,Turkmenistan,2023,urban_population_pct,47.0678875054171
+TKM,Turkmenistan,2022,urban_population_pct,47.0592103414926
+TKM,Turkmenistan,2021,urban_population_pct,47.0581410301711
+TKM,Turkmenistan,2020,urban_population_pct,47.0546961907259
+TKM,Turkmenistan,2019,urban_population_pct,47.0494562466485
+TKM,Turkmenistan,2018,urban_population_pct,47.0423948717765
+TKM,Turkmenistan,2017,urban_population_pct,47.0334857399476
+TKM,Turkmenistan,2016,urban_population_pct,47.0227025249994
+TKM,Turkmenistan,2015,urban_population_pct,47.0100189007695
+TKM,Turkmenistan,2014,urban_population_pct,46.9954085410955
+TKM,Turkmenistan,2013,urban_population_pct,46.9788451198152
+TKM,Turkmenistan,2012,urban_population_pct,46.9603023107661
+TKM,Turkmenistan,2011,urban_population_pct,46.9397537877858
+TKM,Turkmenistan,2010,urban_population_pct,46.9171732247121
+TKM,Turkmenistan,2009,urban_population_pct,46.8925342953825
+TKM,Turkmenistan,2008,urban_population_pct,46.8658106736347
+TKM,Turkmenistan,2007,urban_population_pct,46.8369760333063
+TKM,Turkmenistan,2006,urban_population_pct,46.8060040482349
+TKM,Turkmenistan,2005,urban_population_pct,46.7728683922582
+TKM,Turkmenistan,2004,urban_population_pct,46.7375427392139
+TKM,Turkmenistan,2003,urban_population_pct,46.7000007629395
+TKM,Turkmenistan,2002,urban_population_pct,46.5924846062154
+TKM,Turkmenistan,2001,urban_population_pct,46.3715562022892
+TKM,Turkmenistan,2000,urban_population_pct,46.0736689106993
+UZB,Uzbekistan,2025,urban_population_pct,51.0173495084299
+UZB,Uzbekistan,2024,urban_population_pct,50.9986686706543
+UZB,Uzbekistan,2023,urban_population_pct,50.9964841114568
+UZB,Uzbekistan,2022,urban_population_pct,50.9847412109375
+UZB,Uzbekistan,2021,urban_population_pct,50.9269905090332
+UZB,Uzbekistan,2020,urban_population_pct,50.7670402526855
+UZB,Uzbekistan,2019,urban_population_pct,50.5920104980469
+UZB,Uzbekistan,2018,urban_population_pct,50.5814971923828
+UZB,Uzbekistan,2017,urban_population_pct,50.6787376403809
+UZB,Uzbekistan,2016,urban_population_pct,50.6572189331055
+UZB,Uzbekistan,2015,urban_population_pct,50.6597328186035
+UZB,Uzbekistan,2014,urban_population_pct,50.8868713378906
+UZB,Uzbekistan,2013,urban_population_pct,51.1276969909668
+UZB,Uzbekistan,2012,urban_population_pct,51.3359680175781
+UZB,Uzbekistan,2011,urban_population_pct,51.3395500183105
+UZB,Uzbekistan,2010,urban_population_pct,51.3321647644043
+UZB,Uzbekistan,2009,urban_population_pct,51.6105041503906
+UZB,Uzbekistan,2008,urban_population_pct,51.7943572998047
+UZB,Uzbekistan,2007,urban_population_pct,51.7087010288873
+UZB,Uzbekistan,2006,urban_population_pct,51.4638817209862
+UZB,Uzbekistan,2005,urban_population_pct,51.0781236333777
+UZB,Uzbekistan,2004,urban_population_pct,50.5696510233382
+UZB,Uzbekistan,2003,urban_population_pct,49.9566881481443
+UZB,Uzbekistan,2002,urban_population_pct,49.2574592650723
+UZB,Uzbekistan,2001,urban_population_pct,48.4901886313987
+UZB,Uzbekistan,2000,urban_population_pct,47.6731005044
+KAZ,Kazakhstan,2025,population_growth_pct,1.21239553353742
+KAZ,Kazakhstan,2024,population_growth_pct,1.28276364646616
+KAZ,Kazakhstan,2023,population_growth_pct,1.46415151694869
+KAZ,Kazakhstan,2022,population_growth_pct,1.46316879039749
+KAZ,Kazakhstan,2021,population_growth_pct,1.33325722721198
+KAZ,Kazakhstan,2020,population_growth_pct,1.4089156380377
+KAZ,Kazakhstan,2019,population_growth_pct,1.45157995956237
+KAZ,Kazakhstan,2018,population_growth_pct,1.49423322942686
+KAZ,Kazakhstan,2017,population_growth_pct,1.5579235201186
+KAZ,Kazakhstan,2016,population_growth_pct,1.53335297365685
+KAZ,Kazakhstan,2015,population_growth_pct,1.49239879824091
+KAZ,Kazakhstan,2014,population_growth_pct,1.46885610538904
+KAZ,Kazakhstan,2013,population_growth_pct,1.4364978420859
+KAZ,Kazakhstan,2012,population_growth_pct,1.39710899026626
+KAZ,Kazakhstan,2011,population_growth_pct,1.35207363651395
+KAZ,Kazakhstan,2010,population_growth_pct,1.29700375015965
+KAZ,Kazakhstan,2009,population_growth_pct,1.17001171080735
+KAZ,Kazakhstan,2008,population_growth_pct,1.03606576058941
+KAZ,Kazakhstan,2007,population_growth_pct,0.948669591386937
+KAZ,Kazakhstan,2006,population_growth_pct,0.845600611531775
+KAZ,Kazakhstan,2005,population_growth_pct,0.74145148778579
+KAZ,Kazakhstan,2004,population_growth_pct,0.650552959098631
+KAZ,Kazakhstan,2003,population_growth_pct,0.577653086141081
+KAZ,Kazakhstan,2002,population_growth_pct,0.519509431468551
+KAZ,Kazakhstan,2001,population_growth_pct,0.479119436795366
+KAZ,Kazakhstan,2000,population_growth_pct,0.292205742065896
+KGZ,Kyrgyz Republic,2025,population_growth_pct,1.66425490124613
+KGZ,Kyrgyz Republic,2024,population_growth_pct,1.70540730430368
+KGZ,Kyrgyz Republic,2023,population_growth_pct,1.76957037310792
+KGZ,Kyrgyz Republic,2022,population_growth_pct,1.7936545985598
+KGZ,Kyrgyz Republic,2021,population_growth_pct,1.83581016918265
+KGZ,Kyrgyz Republic,2020,population_growth_pct,2.04838545399769
+KGZ,Kyrgyz Republic,2019,population_growth_pct,2.24236415055009
+KGZ,Kyrgyz Republic,2018,population_growth_pct,2.15497985981547
+KGZ,Kyrgyz Republic,2017,population_growth_pct,2.10483082494568
+KGZ,Kyrgyz Republic,2016,population_growth_pct,2.21536456642779
+KGZ,Kyrgyz Republic,2015,population_growth_pct,2.24669257424341
+KGZ,Kyrgyz Republic,2014,population_growth_pct,2.20325649556304
+KGZ,Kyrgyz Republic,2013,population_growth_pct,2.18875701963339
+KGZ,Kyrgyz Republic,2012,population_growth_pct,1.88401276584283
+KGZ,Kyrgyz Republic,2011,population_growth_pct,1.44419717615299
+KGZ,Kyrgyz Republic,2010,population_growth_pct,1.4261662918386
+KGZ,Kyrgyz Republic,2009,population_growth_pct,1.32447839254888
+KGZ,Kyrgyz Republic,2008,population_growth_pct,0.951050106115373
+KGZ,Kyrgyz Republic,2007,population_growth_pct,0.953819648780638
+KGZ,Kyrgyz Republic,2006,population_growth_pct,1.07375909231552
+KGZ,Kyrgyz Republic,2005,population_growth_pct,1.1283845920008
+KGZ,Kyrgyz Republic,2004,population_growth_pct,1.2102014656817
+KGZ,Kyrgyz Republic,2003,population_growth_pct,1.0485234010087
+KGZ,Kyrgyz Republic,2002,population_growth_pct,0.9185254624642
+KGZ,Kyrgyz Republic,2001,population_growth_pct,0.949086383559028
+KGZ,Kyrgyz Republic,2000,population_growth_pct,1.18989565060204
+TJK,Tajikistan,2025,population_growth_pct,1.83193545840317
+TJK,Tajikistan,2024,population_growth_pct,1.91732317936133
+TJK,Tajikistan,2023,population_growth_pct,2.01812009749216
+TJK,Tajikistan,2022,population_growth_pct,2.13728529423458
+TJK,Tajikistan,2021,population_growth_pct,2.20738922074721
+TJK,Tajikistan,2020,population_growth_pct,2.27553632959872
+TJK,Tajikistan,2019,population_growth_pct,2.36385658944468
+TJK,Tajikistan,2018,population_growth_pct,2.40737599740749
+TJK,Tajikistan,2017,population_growth_pct,2.45467083241302
+TJK,Tajikistan,2016,population_growth_pct,2.53351872618566
+TJK,Tajikistan,2015,population_growth_pct,2.55779351442662
+TJK,Tajikistan,2014,population_growth_pct,2.50974038960922
+TJK,Tajikistan,2013,population_growth_pct,2.49710956677516
+TJK,Tajikistan,2012,population_growth_pct,2.39042338057157
+TJK,Tajikistan,2011,population_growth_pct,2.23107820470165
+TJK,Tajikistan,2010,population_growth_pct,2.13859732955825
+TJK,Tajikistan,2009,population_growth_pct,2.04782606461211
+TJK,Tajikistan,2008,population_growth_pct,1.98075956919701
+TJK,Tajikistan,2007,population_growth_pct,1.92134154744809
+TJK,Tajikistan,2006,population_growth_pct,1.90026148122724
+TJK,Tajikistan,2005,population_growth_pct,1.95661200705717
+TJK,Tajikistan,2004,population_growth_pct,1.96260002776105
+TJK,Tajikistan,2003,population_growth_pct,1.92429974773697
+TJK,Tajikistan,2002,population_growth_pct,1.92125173999603
+TJK,Tajikistan,2001,population_growth_pct,1.93263055464193
+TJK,Tajikistan,2000,population_growth_pct,1.22252956506886
+TKM,Turkmenistan,2025,population_growth_pct,1.64558945876185
+TKM,Turkmenistan,2024,population_growth_pct,1.75064111797897
+TKM,Turkmenistan,2023,population_growth_pct,1.83970100027524
+TKM,Turkmenistan,2022,population_growth_pct,1.92922787802207
+TKM,Turkmenistan,2021,population_growth_pct,2.02444537373143
+TKM,Turkmenistan,2020,population_growth_pct,2.12265535789649
+TKM,Turkmenistan,2019,population_growth_pct,2.20552575085177
+TKM,Turkmenistan,2018,population_growth_pct,2.25592915498978
+TKM,Turkmenistan,2017,population_growth_pct,2.28530711165221
+TKM,Turkmenistan,2016,population_growth_pct,2.2945212778352
+TKM,Turkmenistan,2015,population_growth_pct,2.28610385900461
+TKM,Turkmenistan,2014,population_growth_pct,2.26303880447268
+TKM,Turkmenistan,2013,population_growth_pct,2.22679030905497
+TKM,Turkmenistan,2012,population_growth_pct,2.17776450077759
+TKM,Turkmenistan,2011,population_growth_pct,2.11713816000684
+TKM,Turkmenistan,2010,population_growth_pct,2.0473578649564
+TKM,Turkmenistan,2009,population_growth_pct,1.97407060173285
+TKM,Turkmenistan,2008,population_growth_pct,1.90736323009162
+TKM,Turkmenistan,2007,population_growth_pct,1.86589170971238
+TKM,Turkmenistan,2006,population_growth_pct,1.85993465591178
+TKM,Turkmenistan,2005,population_growth_pct,1.88138831359517
+TKM,Turkmenistan,2004,population_growth_pct,1.91878016561315
+TKM,Turkmenistan,2003,population_growth_pct,1.95992500636987
+TKM,Turkmenistan,2002,population_growth_pct,1.99174937358472
+TKM,Turkmenistan,2001,population_growth_pct,2.00333203545625
+TKM,Turkmenistan,2000,population_growth_pct,1.99474439724003
+UZB,Uzbekistan,2025,population_growth_pct,1.88404754637167
+UZB,Uzbekistan,2024,population_growth_pct,1.97065383660565
+UZB,Uzbekistan,2023,population_growth_pct,2.02114614047908
+UZB,Uzbekistan,2022,population_growth_pct,2.00999064709715
+UZB,Uzbekistan,2021,population_growth_pct,1.9382099918182
+UZB,Uzbekistan,2020,population_growth_pct,1.86830671569358
+UZB,Uzbekistan,2019,population_growth_pct,1.80974442927918
+UZB,Uzbekistan,2018,population_growth_pct,1.72706882389247
+UZB,Uzbekistan,2017,population_growth_pct,1.69442489458676
+UZB,Uzbekistan,2016,population_growth_pct,1.7256215086876
+UZB,Uzbekistan,2015,population_growth_pct,1.72657003352444
+UZB,Uzbekistan,2014,population_growth_pct,1.66460383205049
+UZB,Uzbekistan,2013,population_growth_pct,1.56705560068108
+UZB,Uzbekistan,2012,population_growth_pct,1.51059514364954
+UZB,Uzbekistan,2011,population_growth_pct,1.5301816854096
+UZB,Uzbekistan,2010,population_growth_pct,1.58433607799586
+UZB,Uzbekistan,2009,population_growth_pct,1.60393517508693
+UZB,Uzbekistan,2008,population_growth_pct,1.53479281387558
+UZB,Uzbekistan,2007,population_growth_pct,1.40203000437259
+UZB,Uzbekistan,2006,population_growth_pct,1.28947762259063
+UZB,Uzbekistan,2005,population_growth_pct,1.25081983337066
+UZB,Uzbekistan,2004,population_growth_pct,1.22957581560979
+UZB,Uzbekistan,2003,population_growth_pct,1.21806027288929
+UZB,Uzbekistan,2002,population_growth_pct,1.2267746913706
+UZB,Uzbekistan,2001,population_growth_pct,1.21591389648504
+UZB,Uzbekistan,2000,population_growth_pct,1.26281282930164
+KAZ,Kazakhstan,2025,population_total,20843754.0
+KAZ,Kazakhstan,2024,population_total,20592571.0
+KAZ,Kazakhstan,2023,population_total,20330104.0
+KAZ,Kazakhstan,2022,population_total,20034609.0
+KAZ,Kazakhstan,2021,population_total,19743603.0
+KAZ,Kazakhstan,2020,population_total,19482117.0
+KAZ,Kazakhstan,2019,population_total,19209555.0
+KAZ,Kazakhstan,2018,population_total,18932727.0
+KAZ,Kazakhstan,2017,population_total,18651931.0
+KAZ,Kazakhstan,2016,population_total,18363600.0
+KAZ,Kazakhstan,2015,population_total,18084169.0
+KAZ,Kazakhstan,2014,population_total,17816285.0
+KAZ,Kazakhstan,2013,population_total,17556502.0
+KAZ,Kazakhstan,2012,population_total,17306106.0
+KAZ,Kazakhstan,2011,population_total,17066002.0
+KAZ,Kazakhstan,2010,population_total,16836810.0
+KAZ,Kazakhstan,2009,population_total,16619846.0
+KAZ,Kazakhstan,2008,population_total,16426525.0
+KAZ,Kazakhstan,2007,population_total,16257214.0
+KAZ,Kazakhstan,2006,population_total,16103716.0
+KAZ,Kazakhstan,2005,population_total,15968117.0
+KAZ,Kazakhstan,2004,population_total,15850159.0
+KAZ,Kazakhstan,2003,population_total,15747380.0
+KAZ,Kazakhstan,2002,population_total,15656677.0
+KAZ,Kazakhstan,2001,population_total,15575550.0
+KAZ,Kazakhstan,2000,population_total,15501103.0
+KGZ,Kyrgyz Republic,2025,population_total,7343064.0
+KGZ,Kyrgyz Republic,2024,population_total,7221868.0
+KGZ,Kyrgyz Republic,2023,population_total,7099750.0
+KGZ,Kyrgyz Republic,2022,population_total,6975220.0
+KGZ,Kyrgyz Republic,2021,population_total,6851224.0
+KGZ,Kyrgyz Republic,2020,population_total,6726596.0
+KGZ,Kyrgyz Republic,2019,population_total,6590211.0
+KGZ,Kyrgyz Republic,2018,population_total,6444079.0
+KGZ,Kyrgyz Republic,2017,population_total,6306696.0
+KGZ,Kyrgyz Republic,2016,population_total,6175338.0
+KGZ,Kyrgyz Republic,2015,population_total,6040036.0
+KGZ,Kyrgyz Republic,2014,population_total,5905848.0
+KGZ,Kyrgyz Republic,2013,population_total,5777150.0
+KGZ,Kyrgyz Republic,2012,population_total,5652076.0
+KGZ,Kyrgyz Republic,2011,population_total,5546587.0
+KGZ,Kyrgyz Republic,2010,population_total,5467059.0
+KGZ,Kyrgyz Republic,2009,population_total,5389643.0
+KGZ,Kyrgyz Republic,2008,population_total,5318729.0
+KGZ,Kyrgyz Republic,2007,population_total,5268385.0
+KGZ,Kyrgyz Republic,2006,population_total,5218373.0
+KGZ,Kyrgyz Republic,2005,population_total,5162640.0
+KGZ,Kyrgyz Republic,2004,population_total,5104713.0
+KGZ,Kyrgyz Republic,2003,population_total,5043308.0
+KGZ,Kyrgyz Republic,2002,population_total,4990704.0
+KGZ,Kyrgyz Republic,2001,population_total,4945073.0
+KGZ,Kyrgyz Republic,2000,population_total,4898362.0
+TJK,Tajikistan,2025,population_total,10786734.0
+TJK,Tajikistan,2024,population_total,10590927.0
+TJK,Tajikistan,2023,population_total,10389799.0
+TJK,Tajikistan,2022,population_total,10182222.0
+TJK,Tajikistan,2021,population_total,9966908.0
+TJK,Tajikistan,2020,population_total,9749310.0
+TJK,Tajikistan,2019,population_total,9529966.0
+TJK,Tajikistan,2018,population_total,9307333.0
+TJK,Tajikistan,2017,population_total,9085946.0
+TJK,Tajikistan,2016,population_total,8865631.0
+TJK,Tajikistan,2015,population_total,8643840.0
+TJK,Tajikistan,2014,population_total,8425552.0
+TJK,Tajikistan,2013,population_total,8216724.0
+TJK,Tajikistan,2012,population_total,8014084.0
+TJK,Tajikistan,2011,population_total,7824785.0
+TJK,Tajikistan,2010,population_total,7652141.0
+TJK,Tajikistan,2009,population_total,7490230.0
+TJK,Tajikistan,2008,population_total,7338403.0
+TJK,Tajikistan,2007,population_total,7194477.0
+TJK,Tajikistan,2006,population_total,7057566.0
+TJK,Tajikistan,2005,population_total,6924720.0
+TJK,Tajikistan,2004,population_total,6790547.0
+TJK,Tajikistan,2003,population_total,6658575.0
+TJK,Tajikistan,2002,population_total,6531669.0
+TJK,Tajikistan,2001,population_total,6407377.0
+TJK,Tajikistan,2000,population_total,6284735.0
+TKM,Turkmenistan,2025,population_total,7618847.0
+TKM,Turkmenistan,2024,population_total,7494498.0
+TKM,Turkmenistan,2023,population_total,7364438.0
+TKM,Turkmenistan,2022,population_total,7230193.0
+TKM,Turkmenistan,2021,population_total,7092043.0
+TKM,Turkmenistan,2020,population_total,6949912.0
+TKM,Turkmenistan,2019,population_total,6803944.0
+TKM,Turkmenistan,2018,population_total,6655524.0
+TKM,Turkmenistan,2017,population_total,6507061.0
+TKM,Turkmenistan,2016,population_total,6360041.0
+TKM,Turkmenistan,2015,population_total,6215770.0
+TKM,Turkmenistan,2014,population_total,6075283.0
+TKM,Turkmenistan,2013,population_total,5939341.0
+TKM,Turkmenistan,2012,population_total,5808546.0
+TKM,Turkmenistan,2011,population_total,5683417.0
+TKM,Turkmenistan,2010,population_total,5564356.0
+TKM,Turkmenistan,2009,population_total,5451592.0
+TKM,Turkmenistan,2008,population_total,5345029.0
+TKM,Turkmenistan,2007,population_total,5244046.0
+TKM,Turkmenistan,2006,population_total,5147105.0
+TKM,Turkmenistan,2005,population_total,5052257.0
+TKM,Turkmenistan,2004,population_total,4958093.0
+TKM,Turkmenistan,2003,population_total,4863865.0
+TKM,Turkmenistan,2002,population_total,4769465.0
+TKM,Turkmenistan,2001,population_total,4675409.0
+TKM,Turkmenistan,2000,population_total,4582677.0
+UZB,Uzbekistan,2025,population_total,37053428.0
+UZB,Uzbekistan,2024,population_total,36361859.0
+UZB,Uzbekistan,2023,population_total,35652307.0
+UZB,Uzbekistan,2022,population_total,34938955.0
+UZB,Uzbekistan,2021,population_total,34243696.0
+UZB,Uzbekistan,2020,population_total,33586372.0
+UZB,Uzbekistan,2019,population_total,32964701.0
+UZB,Uzbekistan,2018,population_total,32373490.0
+UZB,Uzbekistan,2017,population_total,31819178.0
+UZB,Uzbekistan,2016,population_total,31284568.0
+UZB,Uzbekistan,2015,population_total,30749346.0
+UZB,Uzbekistan,2014,population_total,30222994.0
+UZB,Uzbekistan,2013,population_total,29724065.0
+UZB,Uzbekistan,2012,population_total,29261903.0
+UZB,Uzbekistan,2011,population_total,28823196.0
+UZB,Uzbekistan,2010,population_total,28385506.0
+UZB,Uzbekistan,2009,population_total,27939328.0
+UZB,Uzbekistan,2008,population_total,27494774.0
+UZB,Uzbekistan,2007,population_total,27076008.0
+UZB,Uzbekistan,2006,population_total,26699043.0
+UZB,Uzbekistan,2005,population_total,26356975.0
+UZB,Uzbekistan,2004,population_total,26029350.0
+UZB,Uzbekistan,2003,population_total,25711259.0
+UZB,Uzbekistan,2002,population_total,25399980.0
+UZB,Uzbekistan,2001,population_total,25090283.0
+UZB,Uzbekistan,2000,population_total,24787054.0

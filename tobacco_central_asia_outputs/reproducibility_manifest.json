@@ -1,0 +1,26 @@
+{
+  "countries_iso3": {
+    "KGZ": "Kyrgyzstan",
+    "KAZ": "Kazakhstan",
+    "UZB": "Uzbekistan",
+    "TJK": "Tajikistan",
+    "TKM": "Turkmenistan"
+  },
+  "who_api": "https://ghoapi.azureedge.net/api",
+  "world_bank_api": "https://api.worldbank.org/v2",
+  "selected_who_indicator_codes": [],
+  "created_utc": "2026-12-13T17:46:19.991798+00:00",
+  "notes": [
+    "Keep tobacco use prevalence distinct from smoking prevalence.",
+    "Do not interpret country aggregates as individual-level behavior.",
+    "Do not infer district-level patterns from national observations.",
+    "Use chronological validation and document the cutoff year.",
+    "Associations and SHAP values are not causal effects."
+  ],
+  "analysis_target": "SH.PRV.SMOK",
+  "analysis_definition": "Age-standardized current use of any tobacco product, adults 15+; sourced from WHO GHO via World Bank WDI.",
+  "analysis_data_file": "tobacco_central_asia_outputs/central_asia_tobacco_prevalence_wdi.csv",
+  "analysis_observed_total_values": 36,
+  "analysis_note": "Descriptive evidence only; missing values are not imputed; reasons and causal effects are not identified.",
+  "analysis_generated_utc": "2026-12-25T16:32:26.278442+00:00"
+}
